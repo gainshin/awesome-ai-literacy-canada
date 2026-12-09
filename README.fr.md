@@ -62,6 +62,6 @@ Ne téléversez pas les renseignements personnels d'un membre de la famille dans
 
 ## À propos de la personne qui tient la carte
 
-Joshua Hsiao (GAINSHIN), à Montréal, écrit la version longue dans [AI 素養與隱私體驗](https://privacyux.substack.com/).
+Joshua Hsiao (GAINSHIN), à Montréal, écrit la version longue dans [Littératie en IA et expérience de la vie privée](https://privacyux.substack.com/).
 
 Le texte de cette carte est sous [CC BY 4.0](LICENSE).

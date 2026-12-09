@@ -62,6 +62,6 @@ Do not upload a family member's personal information to any AI tool. Name, photo
 
 ## About the curator
 
-Joshua Hsiao (GAINSHIN), in Montreal, writes the longer pieces at [AI 素養與隱私體驗](https://privacyux.substack.com/).
+Joshua Hsiao (GAINSHIN), in Montreal, writes the longer pieces at [AI Literacy and Privacy Experience](https://privacyux.substack.com/).
 
 Text of this map is [CC BY 4.0](LICENSE).
