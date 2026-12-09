@@ -1,0 +1,8 @@
+# Badge URLs 404 until the workflow has run once on main.
+exclude = [
+  'https://github\.com/gainshin/awesome-ai-literacy-canada/actions/',
+]
+
+exclude_path = [".git"]
+max_retries = 2
+timeout = 20
