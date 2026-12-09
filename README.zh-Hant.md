@@ -11,7 +11,7 @@
 
 收錄來源包括：Amii「Essentials for Canadians」等公共 AI 素養課程；加拿大反詐騙中心（CAFC）、Get Cyber Safe／Pensez cybersécurité、聯邦隱私專員公署（OPC）與魁北克 CAI 等政府資源；MediaSmarts／HabiloMédias、CIVIX、Common Sense Media 與 Google 的 Be Internet Awesome 等媒體識讀與兒童安全教材；以及 Kate Arthur、Nicolle Weeks（AI Literacy Guide）、Sam Illingworth（Slow AI）等獨立作者的電子報與著作。
 
-地圖從 Joshua Hsiao（GAINSHIN）在研究與專欄裡讀過、審過的資源開始整理，也歡迎老師、圖書館員、社工、長者服務志工與家長加入收錄，或推薦你覺得有用的資源。
+地圖從 Gainshin Hsiao（Joshua）在研究與專欄裡讀過、審過的資源開始整理，也歡迎老師、圖書館員、社工、長者服務志工與家長加入收錄，或推薦你覺得有用的資源。
 
 [參考來源](#參考來源)列在下面，還沒有逐筆審過，不計入筆數。情境表指向的各區仍然是空的，不能直接交給家人。
 
@@ -182,7 +182,7 @@
 
 ## 關於策展人
 
-由住在蒙特婁的 **GAINSHIN Hsiao（Joshua）** 維護。他是 McGill 大學資訊研究所 ACT Research Group 的研究生（指導教授 Karyn Moffatt），研究「AI 稽核證據的呈現方式，如何影響人們對 AI 結果的信任判斷」，平時也在西島的 Literacy Unlimited 擔任識讀志工。這份地圖把研究裡的問題「誰來查證 AI？」帶回家庭：寫給家裡那個懂 AI、要替爸媽和孩子把關的人。
+由住在蒙特婁的 **Gainshin Hsiao（Joshua）** 維護。他是 McGill 大學資訊研究所 ACT Research Group 的研究生（指導教授 Karyn Moffatt），研究「AI 稽核證據的呈現方式，如何影響人們對 AI 結果的信任判斷」，平時也在西島的 Literacy Unlimited 擔任識讀志工。這份地圖把研究裡的問題「誰來查證 AI？」帶回家庭：寫給家裡那個懂 AI、要替爸媽和孩子把關的人。
 
 不同深度的筆記與長文放在以下三處：
 

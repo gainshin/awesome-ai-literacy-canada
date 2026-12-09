@@ -11,7 +11,7 @@ L'information sur la littératie en IA est dispersée entre la recherche, les no
 
 Les sources en cours de rassemblement comprennent des cours publics comme Essentials for Canadians d'Amii ; des ressources gouvernementales du Centre antifraude du Canada (CAFC), de Pensez cybersécurité / Get Cyber Safe, du Commissariat à la protection de la vie privée du Canada (CPVP) et de la Commission d'accès à l'information du Québec (CAI) ; du matériel de littératie médiatique et de sécurité des enfants de MediaSmarts / HabiloMédias, CIVIX, Common Sense Media et Be Internet Awesome de Google ; ainsi que des infolettres et des livres d'auteurs indépendants, dont Kate Arthur, Nicolle Weeks (AI Literacy Guide) et Sam Illingworth (Slow AI).
 
-La carte part des ressources que Joshua Hsiao (GAINSHIN) a lues et vérifiées dans sa recherche et ses chroniques. Le personnel enseignant, les bibliothécaires, les travailleuses et travailleurs sociaux, les bénévoles auprès des personnes aînées et les parents peuvent ajouter une source, ou en recommander une qu'ils ont trouvée utile.
+La carte part des ressources que Gainshin Hsiao (Joshua) a lues et vérifiées dans sa recherche et ses chroniques. Le personnel enseignant, les bibliothécaires, les travailleuses et travailleurs sociaux, les bénévoles auprès des personnes aînées et les parents peuvent ajouter une source, ou en recommander une qu'ils ont trouvée utile.
 
 Les [sources de référence](#sources-reference) plus bas n'ont pas été vérifiées une par une, et elles ne comptent pas. Les sections visées par le tableau restent vides. On ne les remet pas à une famille.
 
@@ -182,7 +182,7 @@ Le personnel enseignant, les bibliothécaires et les travailleuses et travailleu
 
 ## À propos de la personne qui tient la carte
 
-Tenue par **GAINSHIN Hsiao (Joshua)**, à Montréal. Il est étudiant aux cycles supérieurs à l'École des sciences de l'information de l'Université McGill, au sein de l'ACT Research Group, sous la direction de Karyn Moffatt. Sa recherche porte sur la façon dont la présentation des preuves d'un audit d'IA change le jugement de confiance envers un résultat d'IA. Il est aussi bénévole en alphabétisation à Literacy Unlimited, dans l'Ouest-de-l'Île. Cette carte ramène à la maison la question de recherche « Qui vérifie une IA? ». Elle est écrite pour la personne de la famille qui comprend déjà l'IA et qui fait le tri pour les parents et les enfants.
+Tenue par **Gainshin Hsiao (Joshua)**, à Montréal. Il est étudiant aux cycles supérieurs à l'École des sciences de l'information de l'Université McGill, au sein de l'ACT Research Group, sous la direction de Karyn Moffatt. Sa recherche porte sur la façon dont la présentation des preuves d'un audit d'IA change le jugement de confiance envers un résultat d'IA. Il est aussi bénévole en alphabétisation à Literacy Unlimited, dans l'Ouest-de-l'Île. Cette carte ramène à la maison la question de recherche « Qui vérifie une IA? ». Elle est écrite pour la personne de la famille qui comprend déjà l'IA et qui fait le tri pour les parents et les enfants.
 
 Notes et textes plus longs, à trois profondeurs :
 

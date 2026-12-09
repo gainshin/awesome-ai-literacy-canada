@@ -11,7 +11,7 @@ AI literacy material is scattered across research, news, government pages, newsl
 
 The sources being gathered include public courses such as Amii's Essentials for Canadians; government material from the Canadian Anti-Fraud Centre (CAFC), Get Cyber Safe / Pensez cybersécurité, the Office of the Privacy Commissioner of Canada (OPC), and Quebec's Commission d'accès à l'information (CAI); media-literacy and child-safety material from MediaSmarts / HabiloMédias, CIVIX, Common Sense Media, and Google's Be Internet Awesome; and newsletters and books by independent authors, including Kate Arthur, Nicolle Weeks (AI Literacy Guide), and Sam Illingworth (Slow AI).
 
-The map starts from resources Joshua Hsiao (GAINSHIN) has read and reviewed in his research and columns. Teachers, librarians, social workers, volunteers who work with older adults, and parents are welcome to add a source, or to recommend one they have found useful.
+The map starts from resources Gainshin Hsiao (Joshua) has read and reviewed in his research and columns. Teachers, librarians, social workers, volunteers who work with older adults, and parents are welcome to add a source, or to recommend one they have found useful.
 
 The [reference sources](#reference-sources) below have not been reviewed one by one, and they do not count. The sections the situation table points to are still empty. Do not hand them to a family.
 
@@ -182,7 +182,7 @@ Teachers, librarians, and social workers can add a source. The maintainer follow
 
 ## About the curator
 
-Maintained by **GAINSHIN Hsiao (Joshua)**, in Montreal. He is a graduate student in the School of Information Studies at McGill University, in the ACT Research Group, supervised by Karyn Moffatt. His research asks how the presentation of AI audit evidence changes people's trust in an AI result. He also volunteers in adult literacy at Literacy Unlimited, on the West Island. This map brings the research question "Who checks an AI?" back into the home. It is written for the person in the family who already understands AI and who checks it for parents and children.
+Maintained by **Gainshin Hsiao (Joshua)**, in Montreal. He is a graduate student in the School of Information Studies at McGill University, in the ACT Research Group, supervised by Karyn Moffatt. His research asks how the presentation of AI audit evidence changes people's trust in an AI result. He also volunteers in adult literacy at Literacy Unlimited, on the West Island. This map brings the research question "Who checks an AI?" back into the home. It is written for the person in the family who already understands AI and who checks it for parents and children.
 
 Notes and longer pieces, at three different depths:
 
