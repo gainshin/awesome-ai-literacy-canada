@@ -73,7 +73,7 @@
 
 家人問「它剛剛那段話是什麼意思？」
 
-- [Amii「Essentials for Canadians」](https://canadians.ailiteracyforall.ca/the-course)（頁面寫 Coming December 2026，章節仍是 Coming soon。2026-12-09 看過）
+- [Amii「Essentials for Canadians」](https://canadians.ailiteracyforall.ca/the-course)（免費線上課程，已開放，共六章，有英文版和法文版。2026-12-22 看過）
 - [Nicolle Weeks，AI Literacy Guide 詞彙表](https://ailiteracyguide.com/glossary)
 - [Kate Arthur](https://karthurmedia.com/about-us/)／[Digital Moment](https://www.digitalmoment.org/)
 

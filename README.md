@@ -73,7 +73,7 @@ Not reviewed one by one, so they do not count above, and they are not pages to p
 
 The family asks, "What did that sentence actually mean?"
 
-- [Amii, Essentials for Canadians](https://canadians.ailiteracyforall.ca/the-course) (the page says Coming December 2026, and the chapters still say Coming soon. Looked at on 2026-12-09)
+- [Amii, Essentials for Canadians](https://canadians.ailiteracyforall.ca/the-course) (free online course, now available: six chapters, in English and French. Looked at on 2026-12-22)
 - [Nicolle Weeks, AI Literacy Guide glossary](https://ailiteracyguide.com/glossary)
 - [Kate Arthur](https://karthurmedia.com/about-us/) / [Digital Moment](https://www.digitalmoment.org/)
 
