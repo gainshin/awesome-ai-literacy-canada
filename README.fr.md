@@ -73,7 +73,7 @@ Pas encore vérifiées une par une : elles ne comptent pas dans le total ci-dess
 
 La famille demande : « Qu'est-ce que cette phrase veut dire ? »
 
-- [Amii, Essentials for Canadians](https://canadians.ailiteracyforall.ca/the-course) (la page dit Coming December 2026, et les chapitres disent encore Coming soon. Page consultée le 2026-12-09)
+- [Amii, Essentials for Canadians](https://canadians.ailiteracyforall.ca/the-course) (cours en ligne gratuit, maintenant offert : six chapitres, en anglais et en français. Page consultée le 2026-12-22)
 - [Nicolle Weeks, glossaire d'AI Literacy Guide](https://ailiteracyguide.com/glossary)
 - [Kate Arthur](https://karthurmedia.com/about-us/) / [Digital Moment](https://www.digitalmoment.org/fr)
 
