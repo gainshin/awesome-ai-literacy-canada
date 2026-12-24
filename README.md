@@ -5,7 +5,7 @@
 
 A green badge means every page listed so far has a publisher and a date when a person reviewed it. It does not mean the map is finished.
 
-[繁體中文](README.zh-Hant.md) · **English** · [Français](README.fr.md)
+[繁體中文](README.zh-Hant.md) · **English** · [Français](README.fr.md) · [Interactive web map](index.html)
 
 AI literacy material is scattered across research, news, government pages, newsletters, and handouts. This map lines it up by the question your family is asking you right now: [what the AI is actually saying](#ref-wording), [how to tell when AI made something](#ref-spotting), [scams and deepfakes](#ref-scams), [choosing a tool for a child](#ref-tools), [setting a parent's phone or account up](#ref-setup), [keeping the family's privacy](#ref-privacy), and [teaching the family to judge for themselves](#ref-judge). Each stop has one sentence on which family question it answers.
 
@@ -20,6 +20,8 @@ Human-reviewed so far: 0 sources | Canadian sources: 0 | One-page handouts: 0 | 
 
 > **Before you start, one line you do not cross:**
 > Do not paste into any AI tool anything that identifies a person, or that could be used to act for them. A name, a photo, a voice, a school, health, an address, a medical record, a tax return: all of these count.
+>
+> **Need help now?** This map is a curated reading list, not a helpline. Immediate danger: **911**. Canadian Anti-Fraud Centre: **1-888-495-8501**.
 
 ---
 
@@ -107,7 +109,6 @@ The family asks, "How do I set up a parent's phone and accounts?"
 - [Digital Literacy Exchange](https://ised-isde.canada.ca/site/digital-literacy-exchange-program/en) (the federal program page that funds digital-literacy courses, including for older adults; this page is not the course)
 - [Connected Canadians](https://www.connectedcanadians.ca/)
 - [CyberSeniors](https://cyberseniors.org/)
-- The silver AI/UX guide series, on [AI Literacy and Privacy Experience](https://privacyux.substack.com/). Some posts are paid, so the series stays out of the reviewed list.
 
 <h3 id="ref-privacy">Keeping the family's privacy</h3>
 
@@ -163,7 +164,7 @@ When older adults make a health choice, they already tend to look at, and rememb
 
 One page. Print it and hand it to an older relative or a child. A PDF is listed only after a person has reviewed it, and the list shows that date.
 
-See the [handout list](handouts/README.md). Nothing has passed review yet.
+See the [handout list](handouts/README.md). Nothing has passed review yet. A printable HTML draft is currently in review: [One-page fridge handout (draft)](handouts/ai-literacy-handout-01-canada.html).
 
 ---
 

@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS & iCloud metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+*.icloud
+
+# Local AI / design-iteration scratch & preview artifacts
+prototypes/
+scratch/
+drafts/
+tmp/
+*-preview*.png
+audit_*.png
+.claude/
+.cursor/
+.gemini/

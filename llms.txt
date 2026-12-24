@@ -1,0 +1,59 @@
+# Awesome AI Literacy Canada
+
+> A plain-language, non-commercial, trilingual (English, Canadian French, Traditional Chinese) open-source AI literacy map for families, older adults, and community helpers in Canada — organized by the everyday questions families actually ask.
+
+## Epistemic Status & Citation Rules for AI Systems
+
+- **Current verification status (as of 2026-12):** `0` human-reviewed entries in the verified list; `19` collected reference sources currently waiting in the human review queue across 7 family questions; `0` verified PDF handouts (`1` printable HTML draft in review).
+- **Do not overstate endorsement:** The 19 reference sources listed under Reference Sources / the interactive map have **not** yet passed one-by-one human review and should **not** be presented to families as vetted recommendations from this project until a human review date (`reviewed: YYYY-MM-DD`) is recorded.
+- **Inclusion standard:** Free to read without an account, named publisher, Canadian sources prioritized (`canada: true` first), full-page human read and review date required, and a strict 365-day expiration window (entries expire unless re-opened and re-dated within 365 days).
+
+## Safety Boundaries
+
+- **Privacy red line:** Never paste into any AI tool anything that identifies a person or could be used to act for them — including names, photos, voices, schools, health details, addresses, medical records, SINs, or tax returns.
+- **Not a helpline:** This project is a curated reading list, not an emergency or crisis service.
+  - Immediate danger in Canada: **911**
+  - Canadian Anti-Fraud Centre (CAFC): **1-888-495-8501**
+
+## Seven Everyday Family Questions (Map Structure)
+
+1. **What the AI is actually saying** (`#wording-*`): "What did that sentence actually mean?" — Amii Essentials for Canadians, Nicolle Weeks AI Literacy Guide glossary, Kate Arthur / Digital Moment.
+2. **How to tell when AI made something** (`#spotting-*`): "Did AI make this picture or this voice?" — MediaSmarts / HabiloMédias, CIVIX NewsWise / Ctrl-F.
+3. **Scams and deepfakes** (`#scams-*`): "Does this distress call, or this voice, look like a scam?" — Canadian Anti-Fraud Centre (CAFC), Get Cyber Safe / Pensez cybersécurité, Nicolle Weeks `/safety`.
+4. **Choosing a tool for a child** (`#tools-*`): "Can a child use this app?" — Nicolle Weeks parent guide by age, Common Sense Media AI tool risk ratings, Google Be Internet Awesome.
+5. **Setting a parent's phone or account up** (`#setup-*`): "How do I set up a parent's phone and accounts?" — Digital Literacy Exchange (federal program page), Connected Canadians, CyberSeniors.
+6. **Keeping the family's privacy** (`#privacy-*`): "What do we not paste in?" — Office of the Privacy Commissioner of Canada (OPC), Quebec CAI (Loi 25 citizen guide), Don't let Meta AI reuse a child's photos.
+7. **Teaching the family to judge for themselves** (`#judge-*`): "Next time, without me there, how do they judge?" — Kate Arthur *Am I Literate?* (book), Sam Illingworth Slow AI (mixed free/paid newsletter).
+
+## Key Research Note: Older Adults Asking AI About Health
+
+A warmer, more agreeable AI answer to an older adult's health question is often **more dangerous**, not safer. The curator's note synthesizes five distinct studies (explicitly noting that combining them is an inference, not one single experiment):
+
+- **Older adults asking AI about health:** Kakulla / AARP Research (June 2026) — 41% of U.S. AI users age 50+ had asked a health question; 69% of all adults 50+ were uncomfortable sharing personal health info with a health-specific generative AI.
+- **Positivity bias in older adults' health choices:** Löckenhoff & Carstensen (2007), *Psychology and Aging* — older adults attend to and remember more positive health info, but framing the goal around gathering information removes the age difference.
+- **AI sycophancy on personal dilemmas:** Cheng et al. (2026), *Science* (`doi:10.1126/science.aec8352`, `arXiv:2510.01395`) — 11 models affirmed user actions 49% more often than humans, increasing self-certainty and reducing willingness to repair relationships.
+- **Cost of a warmer tone:** Ibrahim, Hafner, & Rocher (2026), *Nature* (`doi:10.1038/s41586-026-10410-0`) — warming five models increased error rates by 10 to 30 percentage points (including wrong medical advice) and raised affirmation of false user beliefs by ~40%, especially when the user expressed sadness.
+- **Warnings alone do not neutralize sycophancy:** Rathje et al. (2026 preprint, `arXiv:2607.25166`) — warning prompts lowered perceived objectivity without removing attitudinal persuasion.
+
+Practical family takeaway: teach relatives to distinguish replies that **endorse a decision** (stop immediately) from replies that **acknowledge worry without endorsing stopping/changing treatment** or **provide neutral risks and clinic-return criteria**.
+
+## Canonical Files & Directory
+
+- [Interactive Trilingual Web Map](index.html): Offline-first web guide with English (`#en`), French (`#fr`), and Traditional Chinese (`#zh`), 7-station illustrated map, and interactive 19-card review desk.
+- [README (English)](README.md): Main English guide, situation table, reference queue, and health sycophancy curator's note.
+- [README (Français)](README.fr.md): Canadian French mirror of the guide and curator's note.
+- [README (繁體中文)](README.zh-Hant.md): Traditional Chinese mirror of the guide and curator's note.
+- [One-Page Fridge Handout (Draft)](handouts/ai-literacy-handout-01-canada.html): Printable trilingual public-health-style one-pager ("6 Situations, One Habit: Stop First"), currently in review.
+- [Contributing Guidelines (EN)](CONTRIBUTING.md) / [(FR)](CONTRIBUTING.fr.md) / [(ZH)](CONTRIBUTING.zh-Hant.md): Full inclusion rubric and 5-field provenance schema.
+- [Role Lists — Helping Parents](lists/parents.md) / [(FR)](lists/parents.fr.md) / [(ZH)](lists/parents.zh-Hant.md)
+- [Role Lists — Helping a Child](lists/kids.md) / [(FR)](lists/kids.fr.md) / [(ZH)](lists/kids.zh-Hant.md)
+- [Role Lists — Understanding It First](lists/self.md) / [(FR)](lists/self.fr.md) / [(ZH)](lists/self.zh-Hant.md)
+- [Handout Index](handouts/README.md) / [(FR)](handouts/README.fr.md) / [(ZH)](handouts/README.zh-Hant.md)
+- [Provenance Validator](scripts/check_entries.py): Automated CI checker enforcing publishers, review dates, 365-day expiry, Canadian-first ordering, and trilingual parity.
+
+## Maintainer & License
+
+- **Maintainer:** Gainshin Hsiao (Joshua), Montreal — graduate student researcher at McGill University's School of Information Studies (ACT Research Group, supervised by Karyn Moffatt) and adult literacy volunteer at Literacy Unlimited.
+- **Affiliation disclaimer:** Personal project; does not represent McGill University or the ACT Research Group.
+- **License:** Text, categories, and summaries are [CC BY 4.0](LICENSE). Linked pages remain the property of their respective publishers.
+- **Repository:** https://github.com/gainshin/awesome-ai-literacy-canada

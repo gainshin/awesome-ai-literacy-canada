@@ -5,7 +5,7 @@
 
 Un badge vert veut dire que chaque page déjà listée a un éditeur et une date de vérification par une personne. Il ne veut pas dire que la carte est complète.
 
-[繁體中文](README.zh-Hant.md) · [English](README.md) · **Français**
+[繁體中文](README.zh-Hant.md) · [English](README.md) · **Français** · [Carte web interactive](index.html)
 
 L'information sur la littératie en IA est dispersée entre la recherche, les nouvelles, les pages gouvernementales, les infolettres et les feuilles à imprimer. Cette carte la range selon la question que votre famille vous pose maintenant : [comprendre ce que l'IA dit](#ref-comprendre), [reconnaître un contenu fait par une IA](#ref-reconnaitre), [les arnaques et les hypertrucages](#ref-arnaques), [choisir un outil pour un enfant](#ref-outils), [régler le téléphone ou le compte d'un parent](#ref-reglage), [protéger la vie privée de la famille](#ref-privee), et [apprendre à la famille à juger par elle-même](#ref-juger). Chaque arrêt a une phrase sur la question familiale à laquelle il répond.
 
@@ -20,6 +20,8 @@ Vérifiés par une personne à ce jour : 0 source | Sources canadiennes : 0 | Fe
 
 > **Avant de commencer, une ligne à ne pas franchir :**
 > Ne collez dans aucun outil d'IA ce qui permet de reconnaître une personne, ou de faire une démarche à sa place. Nom, photo, voix, école, santé, adresse, dossier médical, déclaration de revenus : tout cela compte.
+>
+> **Besoin d'aide maintenant?** Ce site est une liste de lecture, pas une ligne d'aide. Danger immédiat : **911**. Centre antifraude du Canada : **1-888-495-8501**.
 
 ---
 
@@ -107,7 +109,6 @@ La famille demande : « Comment régler le téléphone et les comptes d'un paren
 - [Programme d'échange en matière de littératie numérique](https://ised-isde.canada.ca/site/programme-dechange-matiere-litteratie-numerique/fr) (page du programme fédéral qui finance des cours de littératie numérique, y compris pour les aînés ; ce n'est pas le cours)
 - [Connected Canadians](https://www.connectedcanadians.ca/)
 - [CyberSeniors](https://cyberseniors.org/)
-- La série sur l'IA et l'expérience utilisateur pour les aînés, sur [Littératie en IA et expérience de la vie privée](https://privacyux.substack.com/). Une partie des articles est payante. La série reste hors de la liste vérifiée.
 
 <h3 id="ref-privee">Protéger la vie privée de la famille</h3>
 
@@ -163,7 +164,7 @@ Quand des personnes âgées font un choix de santé, elles regardent et retienne
 
 Une seule page. Imprimez-la et remettez-la à une personne âgée ou à un enfant. Un PDF n'est listé qu'après vérification par une personne, et la liste indique cette date.
 
-Voir la [liste des feuilles](handouts/README.fr.md). Aucun fichier n'a encore passé la vérification.
+Voir la [liste des feuilles](handouts/README.fr.md). Aucun fichier n'a encore passé la vérification. Une ébauche HTML imprimable est en révision : [Feuille d'une page pour le frigo (ébauche)](handouts/ai-literacy-handout-01-canada.html).
 
 ---
 

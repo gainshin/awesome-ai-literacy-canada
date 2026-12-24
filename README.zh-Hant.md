@@ -5,7 +5,7 @@
 
 綠燈只代表目前列出的每一筆都有出處和人工審核日期，不代表這份地圖已經完成。
 
-**繁體中文** · [English](README.md) · [Français](README.fr.md)
+**繁體中文** · [English](README.md) · [Français](README.fr.md) · [互動式網頁版地圖](index.html)
 
 把散落在研究、新聞、政府資源、電子報與講義裡的 AI 素養資訊，照「家人現在問你哪一件事」排成幾站：[看懂 AI 在說什麼](#看懂-ai-在說什麼)、[辨認 AI 做的內容](#辨認-ai-做的內容)、[防詐騙與深偽](#防詐騙與深偽)、[替孩子挑工具](#替孩子挑工具)、[替爸媽設定](#替爸媽設定)、[守住家庭隱私](#守住家庭隱私)，以及[教家人自己判斷](#教家人自己判斷)。每一項都附一句話重點，讓你先知道它能幫你回答家人的哪個問題。
 
@@ -20,6 +20,8 @@
 
 > **開始之前，先守住一條底線：**
 > 不要把能認出某一個人、或能拿去辦事的資料，貼進任何 AI 工具的對話框。姓名、照片、聲音、學校、健康、住址、病歷、報稅單都算。
+>
+> **現在就需要幫忙？** 這裡是白話資料整理，不是即時求助專線。有立即危險請打 **911**；加拿大反詐騙中心 **1-888-495-8501**。
 
 ---
 
@@ -107,7 +109,6 @@
 - [Digital Literacy Exchange](https://ised-isde.canada.ca/site/digital-literacy-exchange-program/en)（聯邦資助數位素養的計畫頁，含長者課程；這頁不是課程本身）
 - [Connected Canadians](https://www.connectedcanadians.ca/)
 - [CyberSeniors](https://cyberseniors.org/)
-- 〈銀髮 AI/UX 指南〉系列，在 [AI 素養與隱私體驗](https://privacyux.substack.com/)。部分文章要付費，先不進已審核清單。
 
 ### 守住家庭隱私
 
@@ -163,7 +164,7 @@
 
 每份只有一頁，印出來可以直接給長輩或孩子看。PDF 要經過人工審核才會列出來，並標註審核日期。
 
-查看[講義清單](handouts/README.zh-Hant.md)（目前尚無已審核的檔案）。
+查看[講義清單](handouts/README.zh-Hant.md)（目前尚無已審核的檔案）。目前有一份可列印的 HTML 草稿正在審查中：[一頁冰箱講義（草稿）](handouts/ai-literacy-handout-01-canada.html)。
 
 ---
 
