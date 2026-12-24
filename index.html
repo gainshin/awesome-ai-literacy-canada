@@ -91,6 +91,17 @@ p{text-wrap:pretty}
 .pick button[aria-pressed=true]{color:var(--ink);border-color:var(--red);font-weight:700}
 .nav-cta{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font:700 15px var(--body);transition:border-color .25s var(--ease-elastic-out),color .25s var(--ease-elastic-out),transform .38s var(--ease-elastic-out),box-shadow .3s}
 .nav-cta:hover{border-color:var(--red);color:var(--red);transform:translateY(-1px);box-shadow:0 4px 12px rgba(169,44,56,0.08)}
+.float-bar{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(247,247,245,0.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #dedad0;box-shadow:0 4px 16px rgba(33,27,27,0.08);transform:translateY(-110%);opacity:0;pointer-events:none;transition:transform .32s var(--ease-elastic-out),opacity .2s ease}
+.float-bar.is-show{transform:translateY(0);opacity:1;pointer-events:auto}
+.fb-in{max-width:1260px;margin:0 auto;padding:4px 28px;min-height:50px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fb-mark{display:inline-flex;align-items:center;gap:8px;min-width:40px;min-height:40px;justify-content:center;text-decoration:none;color:var(--ink);border-radius:8px}
+.fb-mark .fb-title{font-weight:700;font-size:15px;letter-spacing:-0.01em}
+.fb-pick{gap:14px}
+.fb-pick button{min-height:40px;font-size:15px}
+.fb-top{display:inline-flex;align-items:center;gap:5px;min-height:38px;padding:0 12px;border:1px solid #d5d0c4;border-radius:999px;background:#fff;color:var(--ink);font:700 13.5px/1 var(--body);cursor:pointer;white-space:nowrap;transition:border-color .18s,color .18s,background .18s,transform .25s var(--ease-elastic-out)}
+.fb-top:hover,.fb-top:focus-visible{border-color:var(--red);color:var(--red);background:#fff8f8;transform:translateY(-1px)}
+.fb-top svg{width:14px;height:14px;stroke:currentColor;stroke-width:2.3;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+section[id],.mnode[id],.ccard[id],.panel[id]{scroll-margin-top:64px}
 main{max-width:1140px;margin:0 auto;padding:0 24px 0;display:flex;flex-direction:column;gap:64px}
 h2{font:700 32px/1.16 var(--display);text-wrap:balance}
 
@@ -116,6 +127,8 @@ h2{font:700 32px/1.16 var(--display);text-wrap:balance}
 .hero-meta .sep{color:#a8a39b}
 .hero-meta a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px;font-weight:700}
 .hero-meta a:hover{color:var(--red)}
+.hero-meta a.hm-queue{color:var(--soft);font-weight:500;border-bottom-color:transparent}
+.hero-meta a.hm-queue:hover,.hero-meta a.hm-queue:focus-visible{color:var(--red);border-bottom-color:var(--red)}
 
 /* Floating tilted preview cards */
 .fcard{display:block;position:relative;z-index:2;background:#fff;border:1.4px solid #3a3535;border-radius:14px;padding:14px 15px 12px;text-decoration:none;color:var(--ink);box-shadow:0 10px 26px rgba(33,27,27,0.06);transition:transform .5s var(--ease-elastic-out),box-shadow .4s var(--ease-elastic-out),border-color .25s ease}
@@ -141,6 +154,7 @@ h2{font:700 32px/1.16 var(--display);text-wrap:balance}
 /* The map: split into UPPER winding cartographic grid + LOWER active-station detail panel. */
 .map-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;margin-bottom:16px}
 .map-hint{font-size:15.5px;color:var(--soft)}
+.hint-mob{display:none}
 .map-board{position:relative;background:#faf7f1;background-image:linear-gradient(to right,rgba(168,154,136,0.16) 1px,transparent 1px),linear-gradient(to bottom,rgba(168,154,136,0.16) 1px,transparent 1px);background-size:32px 32px;border:1px solid #e4dfd4;border-radius:16px;padding:28px 56px 26px 34px;overflow:hidden}
 .map-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
 .map-nodes{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto;gap:34px 20px}
@@ -238,10 +252,13 @@ h2{font:700 32px/1.16 var(--display);text-wrap:balance}
 .icard-add:hover,.icard-add:focus-visible{border-color:var(--red);background:#f8ecec}
 .icard-add b{font-size:22px;line-height:1;font-weight:500}
 .icard-add span{font-size:12.5px;font-weight:700;line-height:1.3}
-.desk-preview{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding:12px 16px;border-radius:10px;background:#f2efe8;border:1px solid #e2ddd2;font-size:14.5px;line-height:1.45;color:var(--soft)}
+.desk-preview{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;padding:12px 16px;border-radius:10px;background:#f2efe8;border:1px solid #e2ddd2;font-size:14.5px;line-height:1.45;color:var(--soft);transition:background .22s ease,border-color .22s ease}
+.desk-preview.is-active{background:#fdf6dc;border-color:rgba(169,44,56,0.42)}
+.desk-preview .dp-copy{flex:1 1 200px;min-width:0}
 .desk-preview strong{color:var(--ink);font-weight:700}
 .desk-preview .dp-tag{display:inline-flex;align-items:center;padding:2px 8px;border-radius:5px;background:#fff;border:1px solid #dfd9cd;font:800 12.5px/1.2 var(--display);color:var(--red);letter-spacing:0.05em;margin-right:8px}
-.desk-preview .dp-go{font-weight:700;color:var(--red);white-space:nowrap}
+.desk-preview .dp-btn{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid rgba(169,44,56,0.35);background:#fff;color:var(--red);font:700 13.5px/1.2 var(--body);cursor:pointer;white-space:nowrap;transition:background .18s,color .18s,border-color .18s}
+.desk-preview .dp-btn:hover,.desk-preview .dp-btn:focus-visible{background:var(--red);border-color:var(--red);color:#fff}
 /* Collaborator & curation standard section: 5-column 3-band schematic cards + 2-line outputs note */
 .collab{display:flex;flex-direction:column;gap:22px}
 .collab-title{font:700 clamp(28px,3.2vw,34px)/1.14 var(--body);letter-spacing:-0.025em;color:var(--ink)}
@@ -338,9 +355,9 @@ footer{width:100vw;margin:12px calc(50% - 50vw) 0;padding:48px max(24px,calc((10
 @media(max-width:1120px){.hero{width:100vw;margin:0 calc(50% - 50vw);padding:44px 24px clamp(170px,26vw,260px);min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 20px;background-size:100% auto}.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,#f8f5ee 0%,#f8f5ee 36%,rgba(248,245,238,0) 56%)}.hero-center{grid-column:1/-1;order:1;padding-top:0}.fcard.left{order:2;transform-origin:center center;transform:rotate(-2deg);max-width:290px;justify-self:end;width:100%}.fcard.right{order:3;transform-origin:center center;transform:rotate(2deg);max-width:290px;justify-self:start;width:100%}.fcard.left:hover,.fcard.left:focus-visible,.fcard.right:hover,.fcard.right:focus-visible{transform:rotate(0deg) translateY(-6px) scale(1.12)}}
 @media(max-width:1080px){.ft-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ft-help{grid-column:1/-1;order:-1}}
 @media(max-width:1040px){.collab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ccard.ccard-cta{grid-column:1/-1}.prog-sec{grid-template-columns:minmax(0,1fr);gap:22px}.desk-cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:768px){.hero{background-color:#f4f1eb;background-size:100% auto;padding-bottom:clamp(210px,46vw,310px)}.hero::before{display:none}.desk-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:860px){.map-board{padding:18px 16px}.map-svg,.mn-arr{display:none}.map-nodes{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:10px}.s1,.s2,.s3,.s4,.s5,.s6,.s7,.map-tail{grid-column:auto;grid-row:auto}.mnode{align-items:flex-start;text-align:left;padding:12px;border:1px solid #e4dfd4;background:rgba(255,255,255,0.75)}.mnode[aria-expanded=true]{border-color:var(--red);background:#fff}.mn-vis{display:none}.mn-dot{margin-bottom:6px;width:12px;height:12px;border-width:2px}.mn-q{max-width:none}.map-tail{padding-top:12px;align-items:flex-start;text-align:left;border:1.5px dashed #c8c1b4;border-radius:12px;padding:12px}.panel{grid-template-columns:minmax(0,1fr);gap:20px}.map-detail{padding:20px 18px}}
-@media(max-width:560px){main{padding:0 16px 0;gap:46px}footer{padding:36px 16px 28px}.ft-grid{grid-template-columns:minmax(0,1fr);gap:24px}.in{padding:8px 16px;gap:6px 12px}.nav-cta{display:none}.pick{gap:12px}.hero{grid-template-columns:minmax(0,1fr);padding:34px 16px clamp(210px,49vw,285px);gap:18px;background-size:100% auto}.fcard.left,.fcard.right{justify-self:center;transform:none;max-width:100%}.fcard.left:hover,.fcard.left:focus-visible,.fcard.right:hover,.fcard.right:focus-visible{transform:translateY(-2px) scale(1.02)}.hero h1{font-size:clamp(24px,6.8vw,31px)}.hero-sub{font-size:16px}.hero-meta{font-size:14.5px}.map-nodes{grid-template-columns:minmax(0,1fr);gap:8px}.mnode{flex-direction:row;align-items:center;gap:10px;padding:10px 12px}.mn-dot,.mn-num{margin:0}.collab-grid{grid-template-columns:minmax(0,1fr)}.ccard.ccard-cta{grid-column:auto}.cc-top{min-height:0}.desk-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.collab-foot .cf-main .cf-tag{white-space:normal}}
+@media(max-width:860px){.map-head .hint-desk{display:none}.map-head .hint-mob{display:inline}.map-board{padding:14px 12px}.map-svg,.mn-arr{display:none}.map-nodes{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:8px}.s1,.s2,.s3,.s4,.s5,.s6,.s7,.map-tail{grid-column:auto;grid-row:auto}.mnode{flex-direction:row;align-items:center;gap:10px;text-align:left;padding:12px 14px;border:1px solid #e4dfd4;background:rgba(255,255,255,0.85)}.mnode[aria-expanded=true]{border-color:var(--red);background:#fff}.mnode::after{content:"";margin-left:auto;flex:none;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .25s var(--ease-elastic-out),border-color .2s}.mnode[aria-expanded=true]::after{border-color:var(--red);transform:rotate(-135deg) translateY(-2px)}.mn-vis{display:none}.mn-dot{margin:0;width:12px;height:12px;border-width:2px}.mn-num{margin:0}.mn-q{max-width:none;flex:1}.map-tail{padding:12px 14px;align-items:flex-start;text-align:left;border:1.5px dashed #c8c1b4;border-radius:12px}.panel{grid-template-columns:minmax(0,1fr);gap:16px}.map-detail{margin:-2px 0 6px;padding:18px 16px;border-color:rgba(169,44,56,0.34);box-shadow:0 8px 20px rgba(33,27,27,0.05)}.pd-head h3{font-size:23px;margin-bottom:12px}.pd-head .art{width:158px}}
+@media(max-width:768px){.hero{background-color:#f4f1eb;background-size:100% auto;padding-bottom:clamp(210px,46vw,310px)}.hero::before{display:none}.desk-tabs{order:1}.desk-preview{order:2}.desk-cards{order:3;grid-template-columns:repeat(3,minmax(0,1fr))}.desk-cards.is-filtered .icard.is-dim,.desk-cards.is-filtered .icard-add{display:none}.desk-preview .hint-desk{display:none}.desk-preview .hint-mob{display:inline}.fb-mark .fb-title{display:none}.fb-in{padding:4px 14px}}
+@media(max-width:560px){main{padding:0 16px 0;gap:46px}footer{padding:36px 16px 28px}.ft-grid{grid-template-columns:minmax(0,1fr);gap:24px}.in{padding:8px 16px;gap:6px 12px}.nav-cta{display:none}.pick{gap:12px}.fb-in{padding:4px 12px;gap:6px}.fb-pick{gap:10px}.fb-pick button{min-height:44px}.fb-top{min-height:40px;padding:0 11px}.hero{grid-template-columns:minmax(0,1fr);padding:34px 16px clamp(210px,49vw,285px);gap:18px;background-size:100% auto}.fcard.left,.fcard.right{justify-self:center;transform:none;max-width:100%}.fcard.left:hover,.fcard.left:focus-visible,.fcard.right:hover,.fcard.right:focus-visible{transform:translateY(-2px) scale(1.02)}.hero h1{font-size:clamp(24px,6.8vw,31px)}.hero-sub{font-size:16px}.hero-meta{font-size:14.5px}.mnode{padding:11px 12px}.collab-grid{grid-template-columns:minmax(0,1fr)}.ccard.ccard-cta{grid-column:auto}.cc-top{min-height:0}.cc-vis{height:76px;padding:8px 12px}.ccard:not(.ccard-cta) .cc-plus{display:none}.desk-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.desk-preview .dp-btn{min-height:40px}.collab-foot .cf-main .cf-tag{white-space:normal}}
 /* Motion system (inspired by privacyux.ca motion.html — calm, elastic, attention-guiding) */
 @keyframes heroRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes cardFadeIn{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
@@ -389,6 +406,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
 <div class="sr-only" id="a11y-live" aria-live="polite" aria-atomic="true"></div>
 <header class="bar" id="top"><div class="in"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l1.8 4.6 3.1-1.3-.9 3.6 3.5.7-1.9 2.3 1.5 1.8-4.2.5.4 3.3-2.6-.9V22h-1.4v-5.4l-2.6.9.4-3.3-4.2-.5 1.5-1.8-1.9-2.3 3.5-.7-.9-3.6 3.1 1.3z"/></svg></span><span class="name" lang="en">Awesome AI Literacy Canada</span></a>
 <div class="nav-right"><div class="pick" role="group" aria-label="Language / Langue / 語言"><button type="button" data-l="en" lang="en" aria-pressed="true">English</button><button type="button" data-l="fr" lang="fr" aria-pressed="false">Français</button><button type="button" data-l="zh" lang="zh-Hant" aria-pressed="false">中文</button></div><a class="nav-cta" id="nav-cta" href="#help-en">Suggest a source</a></div></div></header>
+<div class="float-bar" id="float-bar" role="region" aria-label="Quick navigation / Navigation rapide / 快速導覽" aria-hidden="true" inert><div class="fb-in"><a class="fb-mark" id="fb-mark" href="#top" aria-label="Back to top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l1.8 4.6 3.1-1.3-.9 3.6 3.5.7-1.9 2.3 1.5 1.8-4.2.5.4 3.3-2.6-.9V22h-1.4v-5.4l-2.6.9.4-3.3-4.2-.5 1.5-1.8-1.9-2.3 3.5-.7-.9-3.6 3.1 1.3z"/></svg></span><span class="fb-title" lang="en">Awesome AI Literacy Canada</span></a><div class="pick fb-pick" role="group" aria-label="Language / Langue / 語言"><button type="button" data-l="en" lang="en" aria-pressed="true">English</button><button type="button" data-l="fr" lang="fr" aria-pressed="false">Français</button><button type="button" data-l="zh" lang="zh-Hant" aria-pressed="false">中文</button></div><button type="button" class="fb-top" id="fb-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span id="fb-top-txt">Top</span></button></div></div>
 <!-- When a source passes review: add class="ok" to its <li> in all three languages, and update the number near the top. -->
 <main id="page-en" lang="en-CA" tabindex="-1" data-title="An AI literacy map, still being drawn. | Awesome AI Literacy Canada">
   <section class="hero" aria-labelledby="hero-h1-en">
@@ -410,7 +428,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
         <span class="h-row"><span class="aud-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"/></svg>older adults</span> <span class="plus" aria-hidden="true">+</span> <span class="aud-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19.5c0-3.1 2.4-5.2 5.5-5.2s5.5 2.1 5.5 5.2"/><circle cx="16.5" cy="9.5" r="2.3"/><path d="M16.5 14.8c2.3 0 4 1.6 4 4.2"/></svg>community helpers</span></span>
       </h1>
       <p class="hero-sub">Plain-language, non-commercial Canadian AI resources—mapped to everyday family questions.</p>
-      <p class="hero-meta"><span>0 reviewed</span><span class="sep" aria-hidden="true">·</span><span>19 in queue</span><span class="sep" aria-hidden="true">·</span><a href="#rules-en">Why we started this →</a></p>
+      <p class="hero-meta"><a class="hm-queue" href="#progress-en">0 reviewed · 19 in queue</a><span class="sep" aria-hidden="true">·</span><a href="#rules-en">Why we started this →</a></p>
     </div>
     <a class="fcard right" href="#map-en" aria-label="Jump to the seven family questions map">
       <div class="fc-top"><span class="fc-tag">Literacy map</span><span class="fc-sub">7 Questions</span></div>
@@ -424,7 +442,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     </a>
   </section>
   <section id="map-en" class="map-sec">
-    <div class="map-head"><h2>What is your family asking you?</h2><span class="map-hint">Pick a stop on the map to read the collected sources below.</span></div>
+    <div class="map-head"><h2>What is your family asking you?</h2><span class="map-hint"><span class="hint-desk">Pick a stop on the map to read the collected sources below.</span><span class="hint-mob">Tap any question to open its collected sources right below.</span></span></div>
     <div class="map-board">
       <svg class="map-svg" aria-hidden="true"><path class="map-route" fill="none" stroke="#5594ba" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path class="map-route-tail" fill="none" stroke="#a92c38" stroke-width="2.2" stroke-dasharray="5 6" stroke-linecap="round"/></svg>
       <div class="map-nodes">
@@ -469,7 +487,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
         <div class="desk-legend" aria-hidden="true"><span><i class="ok"></i>Stamped</span><span><i></i>Waiting</span></div>
       </div>
       <div class="desk-cards" data-desk-cards></div>
-      <div class="desk-preview" data-desk-preview aria-live="polite">Hover or draw a card to inspect a queued source. Click any card to open it on the map.</div>
+      <div class="desk-preview" data-desk-preview aria-live="polite"><span class="hint-desk">Hover or draw a card to inspect a queued source. Click any card to open it on the map.</span><span class="hint-mob">Tap a station number, draw a random slip, or tap any card below.</span></div>
     </div>
   </section>
   <section class="collab" id="rules-en" aria-labelledby="collab-h-en">
@@ -557,7 +575,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
         <span class="h-row"><span class="aud-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"/></svg>les aînés</span> <span class="plus" aria-hidden="true">+</span> <span class="aud-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19.5c0-3.1 2.4-5.2 5.5-5.2s5.5 2.1 5.5 5.2"/><circle cx="16.5" cy="9.5" r="2.3"/><path d="M16.5 14.8c2.3 0 4 1.6 4 4.2"/></svg>les proches aidants</span></span>
       </h1>
       <p class="hero-sub">Des ressources canadiennes en langage clair et sans but lucratif — classées selon les questions de la famille.</p>
-      <p class="hero-meta"><span>0 vérifiée</span><span class="sep" aria-hidden="true">·</span><span>19 en attente</span><span class="sep" aria-hidden="true">·</span><a href="#rules-fr">Pourquoi ce projet →</a></p>
+      <p class="hero-meta"><a class="hm-queue" href="#progress-fr">0 vérifiée · 19 en attente</a><span class="sep" aria-hidden="true">·</span><a href="#rules-fr">Pourquoi ce projet →</a></p>
     </div>
     <a class="fcard right" href="#map-fr" aria-label="Explorer la carte des sept questions">
       <div class="fc-top"><span class="fc-tag">Carte IA</span><span class="fc-sub">7 questions</span></div>
@@ -571,7 +589,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     </a>
   </section>
   <section id="map-fr" class="map-sec">
-    <div class="map-head"><h2>Que vous demande votre famille?</h2><span class="map-hint">Choisissez une étape sur la carte pour voir les sources rassemblées ci-dessous.</span></div>
+    <div class="map-head"><h2>Que vous demande votre famille?</h2><span class="map-hint"><span class="hint-desk">Choisissez une étape sur la carte pour voir les sources rassemblées ci-dessous.</span><span class="hint-mob">Touchez une question pour ouvrir ses sources juste en dessous.</span></span></div>
     <div class="map-board">
       <svg class="map-svg" aria-hidden="true"><path class="map-route" fill="none" stroke="#5594ba" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path class="map-route-tail" fill="none" stroke="#a92c38" stroke-width="2.2" stroke-dasharray="5 6" stroke-linecap="round"/></svg>
       <div class="map-nodes">
@@ -616,7 +634,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
         <div class="desk-legend" aria-hidden="true"><span><i class="ok"></i>Vérifiée</span><span><i></i>En attente</span></div>
       </div>
       <div class="desk-cards" data-desk-cards></div>
-      <div class="desk-preview" data-desk-preview aria-live="polite">Survolez ou tirez une fiche pour la consulter, puis cliquez pour ouvrir sa station.</div>
+      <div class="desk-preview" data-desk-preview aria-live="polite"><span class="hint-desk">Survolez ou tirez une fiche pour la consulter, puis cliquez pour ouvrir sa station.</span><span class="hint-mob">Touchez un numéro de station, tirez une fiche ou touchez une carte ci-dessous.</span></div>
     </div>
   </section>
   <section class="collab" id="rules-fr" aria-labelledby="collab-h-fr">
@@ -704,7 +722,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
         <span class="h-row"><span class="aud-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"/></svg>長輩</span> <span class="plus" aria-hidden="true">+</span> <span class="aud-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19.5c0-3.1 2.4-5.2 5.5-5.2s5.5 2.1 5.5 5.2"/><circle cx="16.5" cy="9.5" r="2.3"/><path d="M16.5 14.8c2.3 0 4 1.6 4 4.2"/></svg>社區助人者</span></span>
       </h1>
       <p class="hero-sub">白話、非商業的加拿大 AI 素養資源，<br>照家人每天真實會問的問題整理。</p>
-      <p class="hero-meta"><span>已審 0 筆</span><span class="sep" aria-hidden="true">·</span><span>待審 19 筆</span><span class="sep" aria-hidden="true">·</span><a href="#rules-zh">我們為什麼做這張地圖 →</a></p>
+      <p class="hero-meta"><a class="hm-queue" href="#progress-zh">已審 0 筆 · 待審 19 筆</a><span class="sep" aria-hidden="true">·</span><a href="#rules-zh">我們為什麼做這張地圖 →</a></p>
     </div>
     <a class="fcard right" href="#map-zh" aria-label="瀏覽七個家庭問題地圖">
       <div class="fc-top"><span class="fc-tag">素養地圖</span><span class="fc-sub">7 個問題</span></div>
@@ -718,7 +736,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     </a>
   </section>
   <section id="map-zh" class="map-sec">
-    <div class="map-head"><h2>家人現在問你哪一件事？</h2><span class="map-hint">點選上方地圖的任一站，在下方閱讀已收集的資料。</span></div>
+    <div class="map-head"><h2>家人現在問你哪一件事？</h2><span class="map-hint"><span class="hint-desk">點選上方地圖的任一站，在下方閱讀已收集的資料。</span><span class="hint-mob">點選任一個問題，直接在下方展開已收集的資料。</span></span></div>
     <div class="map-board">
       <svg class="map-svg" aria-hidden="true"><path class="map-route" fill="none" stroke="#5594ba" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path class="map-route-tail" fill="none" stroke="#a92c38" stroke-width="2.2" stroke-dasharray="5 6" stroke-linecap="round"/></svg>
       <div class="map-nodes">
@@ -763,7 +781,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
         <div class="desk-legend" aria-hidden="true"><span><i class="ok"></i>已蓋印</span><span><i></i>待審查</span></div>
       </div>
       <div class="desk-cards" data-desk-cards></div>
-      <div class="desk-preview" data-desk-preview aria-live="polite">把滑鼠移到任一張卡片上預覽，或直接點卡片跳回地圖開啟該站清單。</div>
+      <div class="desk-preview" data-desk-preview aria-live="polite"><span class="hint-desk">把滑鼠移到任一張卡片上預覽，或直接點卡片跳回地圖開啟該站清單。</span><span class="hint-mob">點上方站號篩選、按「隨機抽一張」，或直接點下方卡片開啟該站。</span></div>
     </div>
   </section>
   <section class="collab" id="rules-zh" aria-labelledby="collab-h-zh">
@@ -841,9 +859,67 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
   const revealSel = '.map-head,.map-board,.map-detail,.desk-left,.desk-cards,.collab-title,.ccard,.collab-foot,.ft-grid>*,.ft-bar';
   for (const el of document.querySelectorAll(revealSel)) el.setAttribute('data-reveal', '');
   const deskI18n = {
-    en: { all: n => `All ${n}`, wait: 'Unread', ok: 'Stamped', go: 'Open station on map', add: 'Suggest a source' },
-    fr: { all: n => `Toutes (${n})`, wait: 'À lire', ok: 'Datée', go: 'Ouvrir sur la carte', add: 'Proposer une fiche' },
-    zh: { all: n => `全部 ${n}`, wait: '待審查', ok: '已蓋印', go: '點此前往該站', add: '推薦下一張卡' }
+    en: { all: n => `All ${n}`, wait: 'Unread', ok: 'Stamped', go: 'Open station →', count: n => `${n} cards`, add: 'Suggest a source' },
+    fr: { all: n => `Toutes (${n})`, wait: 'À lire', ok: 'Datée', go: 'Ouvrir la station →', count: n => `${n} fiches`, add: 'Proposer une fiche' },
+    zh: { all: n => `全部 ${n}`, wait: '待審查', ok: '已蓋印', go: '前往該站 →', count: n => `${n} 張卡`, add: '推薦下一張卡' }
+  };
+  const isMobMap = () => innerWidth <= 860;
+  const scrollToOffset = (el, offset = 62, instant = false) => {
+    if (!el) return;
+    const top = Math.max(0, scrollY + el.getBoundingClientRect().top - offset);
+    window.scrollTo({ top, behavior: (instant || prefersReduced) ? 'auto' : 'smooth' });
+  };
+  const mapApi = new Map();
+  for (const sec of document.querySelectorAll('.map-sec')) {
+    const board = sec.querySelector('.map-board');
+    const detail = sec.querySelector('.map-detail');
+    const btns = [...sec.querySelectorAll('.mnode')];
+    const placeDetail = activeBtn => {
+      if (!board || !detail) return;
+      if (isMobMap() && activeBtn) {
+        if (activeBtn.nextElementSibling !== detail) activeBtn.after(detail);
+      } else if (board.nextElementSibling !== detail) {
+        board.after(detail);
+      }
+    };
+    const open = (b, keep, forceScroll) => {
+      if (!b) return;
+      for (const o of btns) {
+        const on = o === b;
+        const p = document.getElementById(o.getAttribute('aria-controls'));
+        o.setAttribute('aria-expanded', on);
+        p.hidden = !on;
+        if (on && keep && !prefersReduced) {
+          p.classList.remove('is-swap'); void p.offsetWidth; p.classList.add('is-swap');
+          if (detail) { detail.classList.remove('is-ping'); void detail.offsetWidth; detail.classList.add('is-ping'); }
+        }
+      }
+      placeDetail(b);
+      if (detail) detail.classList.add('is-visible');
+      if (keep) history.replaceState(null, '', '#' + b.id);
+      if ((keep || forceScroll) && isMobMap()) {
+        const top = b.getBoundingClientRect().top;
+        if (forceScroll || top < 62 || top > innerHeight * 0.56) scrollToOffset(b, 62);
+      } else if (forceScroll) {
+        scrollToOffset(sec, 62);
+      }
+    };
+    for (const b of btns) b.addEventListener('click', () => open(b, true, false));
+    for (const stepBtn of sec.querySelectorAll('.pd-nav button')) {
+      stepBtn.addEventListener('click', () => {
+        const cur = btns.findIndex(o => o.getAttribute('aria-expanded') === 'true');
+        const next = btns[cur + Number(stepBtn.dataset.step)];
+        if (next) open(next, true, isMobMap());
+      });
+    }
+    const syncLayout = () => placeDetail(btns.find(o => o.getAttribute('aria-expanded') === 'true') || btns[0]);
+    syncLayout();
+    mapApi.set(sec, { open, syncLayout, btns });
+  }
+  const jumpToStation = btn => {
+    const sec = btn?.closest('.map-sec');
+    const api = mapApi.get(sec);
+    if (api) api.open(btn, true, true);
   };
   for (const lang of ['en', 'fr', 'zh']) {
     const page = document.getElementById('page-' + lang);
@@ -854,25 +930,50 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     const cardsEl = prog.querySelector('[data-desk-cards]');
     const previewEl = prog.querySelector('[data-desk-preview]');
     const pickBtn = prog.querySelector('[data-desk-pick]');
+    const defaultPreviewHTML = previewEl.innerHTML;
     const t = deskI18n[lang];
     const cards = [];
+    const stationMeta = new Map();
+    const tabByCode = new Map();
     let okTotal = 0, idx = 0;
-    const setPreview = c => {
+    const setPreview = (item, active) => {
       previewEl.innerHTML = '';
+      previewEl.classList.toggle('is-active', !!active);
       const left = document.createElement('span');
+      left.className = 'dp-copy';
       const tag = document.createElement('span');
       tag.className = 'dp-tag';
-      tag.textContent = c.num;
+      tag.textContent = item.num;
       const strong = document.createElement('strong');
-      strong.textContent = c.label;
+      strong.textContent = item.label;
       left.appendChild(tag);
       left.appendChild(strong);
-      left.appendChild(document.createTextNode(` — ${c.topic}`));
-      const go = document.createElement('span');
-      go.className = 'dp-go';
-      go.textContent = t.go;
+      if (item.sub) left.appendChild(document.createTextNode(` — ${item.sub}`));
+      const goBtn = document.createElement('button');
+      goBtn.type = 'button';
+      goBtn.className = 'dp-btn';
+      goBtn.textContent = t.go;
+      goBtn.addEventListener('click', () => jumpToStation(item.btn));
       previewEl.appendChild(left);
-      previewEl.appendChild(go);
+      previewEl.appendChild(goBtn);
+    };
+    const applyFilter = (code, resetPreview) => {
+      const targetTab = tabByCode.get(code) || tabByCode.get('all');
+      for (const x of filterEl.querySelectorAll('.desk-tab')) x.setAttribute('aria-pressed', x === targetTab);
+      cardsEl.classList.toggle('is-filtered', code !== 'all');
+      for (const c of cards) {
+        c.el.classList.remove('is-picked');
+        c.el.classList.toggle('is-dim', code !== 'all' && c.num !== code);
+      }
+      if (resetPreview) {
+        if (code === 'all') {
+          previewEl.classList.remove('is-active');
+          previewEl.innerHTML = defaultPreviewHTML;
+        } else {
+          const st = stationMeta.get(code);
+          if (st) setPreview({ num: code, label: st.topic, sub: t.count(st.count), btn: st.btn }, true);
+        }
+      }
     };
     const mkTab = (code, label, on) => {
       const b = document.createElement('button');
@@ -880,14 +981,9 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
       b.className = 'desk-tab';
       b.textContent = label;
       b.setAttribute('aria-pressed', on);
-      b.addEventListener('click', () => {
-        for (const x of filterEl.querySelectorAll('.desk-tab')) x.setAttribute('aria-pressed', x === b);
-        for (const c of cards) {
-          c.el.classList.remove('is-picked');
-          c.el.classList.toggle('is-dim', code !== 'all' && c.num !== code);
-        }
-      });
+      b.addEventListener('click', () => applyFilter(code, true));
       filterEl.appendChild(b);
+      tabByCode.set(code, b);
       return b;
     };
     const allTab = mkTab('all', '', true);
@@ -898,6 +994,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
       const panel = document.getElementById(btn.getAttribute('aria-controls'));
       const topic = panel?.querySelector('.pd-kicker span:last-child')?.textContent?.trim() || '';
       const items = [...(panel?.querySelectorAll('.pd-body li') || [])];
+      stationMeta.set(num, { topic, count: items.length, btn });
       for (const li of items) {
         idx++;
         const isOk = li.classList.contains('ok');
@@ -909,13 +1006,10 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
         card.style.setProperty('--dot-d', `${Math.min((idx - 1) * 26, 480)}ms`);
         card.innerHTML = `<span class="ic-top"><span class="ic-st">${num}</span><span class="ic-idx">#${String(idx).padStart(2, '0')}</span></span><span class="ic-name"></span><span class="ic-foot"><span class="ic-state">${isOk ? t.ok : t.wait}</span><span class="ic-seal" aria-hidden="true"></span></span>`;
         card.querySelector('.ic-name').textContent = rawLabel;
-        const meta = { el: card, num, topic, label: rawLabel, isOk, btn };
-        card.addEventListener('mouseenter', () => setPreview(meta));
-        card.addEventListener('focus', () => setPreview(meta));
-        card.addEventListener('click', () => {
-          btn.click();
-          page.querySelector('.map-sec')?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
-        });
+        const meta = { el: card, num, sub: topic, label: rawLabel, isOk, btn };
+        card.addEventListener('mouseenter', () => setPreview(meta, false));
+        card.addEventListener('focus', () => setPreview(meta, false));
+        card.addEventListener('click', () => jumpToStation(btn));
         cardsEl.appendChild(card);
         cards.push(meta);
       }
@@ -930,28 +1024,37 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     prog.querySelector('[data-prog-total]').textContent = `/ ${cards.length}`;
     if (pickBtn) {
       let lastPick = -1;
+      const finishPick = chosen => {
+        if (innerWidth <= 768) applyFilter(chosen.num, false);
+        else applyFilter('all', false);
+        chosen.el.classList.add('is-picked');
+        setPreview(chosen, true);
+      };
       pickBtn.addEventListener('click', () => {
         const pool = cards.filter(c => !c.isOk);
         const list = pool.length ? pool : cards;
         if (!list.length) return;
-        for (const x of filterEl.querySelectorAll('.desk-tab')) x.setAttribute('aria-pressed', x === allTab);
-        for (const c of cards) c.el.classList.remove('is-dim', 'is-picked');
         let next = Math.floor(Math.random() * list.length);
         if (list.length > 1 && next === lastPick) next = (next + 1) % list.length;
         lastPick = next;
         const chosen = list[next];
         if (prefersReduced) {
-          chosen.el.classList.add('is-picked');
-          setPreview(chosen);
+          finishPick(chosen);
           return;
         }
+        if (innerWidth > 768) applyFilter('all', false);
         let step = 0;
         const run = () => {
           for (const c of cards) c.el.classList.remove('is-picked');
-          const cur = step < 5 ? list[Math.floor(Math.random() * list.length)] : chosen;
-          cur.el.classList.add('is-picked');
-          setPreview(cur);
-          if (step++ < 5) setTimeout(run, 65 + step * 20);
+          if (step < 5) {
+            const cur = list[Math.floor(Math.random() * list.length)];
+            cur.el.classList.add('is-picked');
+            setPreview(cur, true);
+            step++;
+            setTimeout(run, 65 + step * 20);
+          } else {
+            finishPick(chosen);
+          }
         };
         run();
       });
@@ -994,8 +1097,9 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     }
   };
   const drawRoutes = () => {
+    for (const api of mapApi.values()) api.syncLayout();
     const board = document.querySelector('main:not([hidden]) .map-board');
-    if (!board || innerWidth <= 860) return;
+    if (!board || isMobMap()) return;
     const svg = board.querySelector('.map-svg');
     const bRect = board.getBoundingClientRect();
     if (!bRect.width) return;
@@ -1017,8 +1121,10 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     board.querySelector('.map-route-tail').setAttribute('d', `M ${p7.x} ${p7.y} L ${tail.x} ${p7.y}`);
   };
   const ids = ['en', 'fr', 'zh'], tabs = document.querySelectorAll('.pick button'), navCta = document.getElementById('nav-cta'), skipLink = document.getElementById('skip-link'), a11yLive = document.getElementById('a11y-live');
+  const topHeader = document.getElementById('top'), floatBar = document.getElementById('float-bar'), fbTop = document.getElementById('fb-top'), fbTopTxt = document.getElementById('fb-top-txt'), fbMark = document.getElementById('fb-mark');
   const ctaLabel = {en: 'Suggest a source', fr: 'Proposer une source', zh: '推薦一筆資料'};
   const skipLabel = {en: 'Skip to main content', fr: 'Passer au contenu principal', zh: '跳到主要內容'};
+  const topLabel = {en: {txt: 'Top', aria: 'Back to top'}, fr: {txt: 'Haut', aria: 'Haut de page'}, zh: {txt: '頂部', aria: '回到頂部'}};
   const show = (l, animateLang) => {
     for (const i of ids) document.getElementById('page-' + i).hidden = i !== l;
     for (const b of tabs) b.setAttribute('aria-pressed', b.dataset.l === l);
@@ -1026,6 +1132,9 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     document.documentElement.lang = m.lang; document.title = m.dataset.title;
     if (navCta) { navCta.textContent = ctaLabel[l]; navCta.href = '#help-' + l; }
     if (skipLink) { skipLink.textContent = skipLabel[l]; skipLink.href = '#page-' + l; }
+    if (fbTopTxt) fbTopTxt.textContent = topLabel[l].txt;
+    if (fbTop) fbTop.setAttribute('aria-label', topLabel[l].aria);
+    if (fbMark) fbMark.setAttribute('aria-label', `Awesome AI Literacy Canada — ${topLabel[l].aria}`);
     if (animateLang && !prefersReduced) {
       document.body.classList.remove('is-lang-switching');
       void document.body.offsetWidth;
@@ -1039,42 +1148,57 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
   const base = t => { const b = t.toLowerCase().split('-')[0]; return b === 'yue' ? 'zh' : b; };
   const prefer = () => (navigator.languages?.length ? navigator.languages : [navigator.language || 'en']).map(base).find(b => ids.includes(b));
   show(fromHash() || prefer() || 'en');
-  if (location.hash.includes('-')) document.getElementById(location.hash.slice(1))?.scrollIntoView();
-  for (const sec of document.querySelectorAll('.map-sec')) {
-    const btns = [...sec.querySelectorAll('.mnode')];
-    const detail = sec.querySelector('.map-detail');
-    const open = (b, keep) => {
-      for (const o of btns) {
-        const on = o === b;
-        const p = document.getElementById(o.getAttribute('aria-controls'));
-        o.setAttribute('aria-expanded', on);
-        p.hidden = !on;
-        if (on && keep && !prefersReduced) {
-          p.classList.remove('is-swap'); void p.offsetWidth; p.classList.add('is-swap');
-          if (detail) { detail.classList.remove('is-ping'); void detail.offsetWidth; detail.classList.add('is-ping'); }
-        }
-      }
-      if (keep) history.replaceState(null, '', '#' + b.id);
-    };
-    for (const b of btns) {
-      b.addEventListener('click', () => open(b, true));
-      if (location.hash === '#' + b.id) { open(b); b.scrollIntoView({block: 'center'}); }
-    }
-    for (const stepBtn of sec.querySelectorAll('.pd-nav button')) {
-      stepBtn.addEventListener('click', () => {
-        const cur = btns.findIndex(o => o.getAttribute('aria-expanded') === 'true');
-        const next = btns[cur + Number(stepBtn.dataset.step)];
-        if (next) open(next, true);
-      });
+  if (location.hash.includes('-')) {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.classList.contains('mnode')) {
+      mapApi.get(target.closest('.map-sec'))?.open(target, false, false);
+      requestAnimationFrame(() => scrollToOffset(target, 62, true));
+    } else if (target) {
+      requestAnimationFrame(() => scrollToOffset(target, 62, true));
     }
   }
+  if (topHeader && floatBar && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      const stuck = !entry.isIntersecting;
+      floatBar.classList.toggle('is-show', stuck);
+      floatBar.setAttribute('aria-hidden', String(!stuck));
+      if (stuck) floatBar.removeAttribute('inert');
+      else floatBar.setAttribute('inert', '');
+    }, { threshold: 0 }).observe(topHeader);
+  }
+  const goTop = e => { if (e) e.preventDefault(); window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' }); };
+  if (fbTop) fbTop.addEventListener('click', goTop);
+  if (fbMark) fbMark.addEventListener('click', goTop);
   addEventListener('resize', drawRoutes);
   addEventListener('load', () => { drawRoutes(); observeReveals(); });
   addEventListener('hashchange', () => { const l = fromHash(); if (l) show(l, true); });
+  const currentSectionPrefix = () => {
+    if (scrollY < 200) return null;
+    const page = document.querySelector('main:not([hidden])');
+    if (!page) return null;
+    const candidates = ['map', 'progress', 'rules'].map(prefix => {
+      const el = page.querySelector(`[id^="${prefix}-"]`);
+      return el ? { prefix, top: el.getBoundingClientRect().top } : null;
+    }).filter(Boolean);
+    const ft = page.querySelector('footer');
+    if (ft && ft.getBoundingClientRect().top < innerHeight * 0.55) return 'footer';
+    let best = null;
+    for (const c of candidates) if (c.top <= innerHeight * 0.45) best = c.prefix;
+    return best;
+  };
   for (const b of tabs) b.addEventListener('click', () => {
-    // Keep the same station open when the language changes.
-    const k = document.querySelector('main:not([hidden]) .mnode[aria-expanded=true]').id.split('-')[0];
-    show(b.dataset.l, true); document.getElementById(k + '-' + b.dataset.l).click(); history.replaceState(null, '', '#' + b.dataset.l);
+    const activeMain = document.querySelector('main:not([hidden])');
+    const secPrefix = currentSectionPrefix();
+    const k = activeMain?.querySelector('.mnode[aria-expanded=true]')?.id.split('-')[0] || 'wording';
+    show(b.dataset.l, true);
+    const nextBtn = document.getElementById(k + '-' + b.dataset.l);
+    if (nextBtn) mapApi.get(nextBtn.closest('.map-sec'))?.open(nextBtn, false, false);
+    history.replaceState(null, '', '#' + b.dataset.l);
+    if (secPrefix) {
+      const nextMain = document.getElementById('page-' + b.dataset.l);
+      const dest = secPrefix === 'footer' ? nextMain?.querySelector('footer') : nextMain?.querySelector(`[id^="${secPrefix}-"]`);
+      if (dest) window.scrollTo({ top: Math.max(0, scrollY + dest.getBoundingClientRect().top - 62), behavior: 'auto' });
+    }
   });
   const isTouchDial = () => matchMedia('(hover: none) and (pointer: coarse)').matches;
   const copyMsg = {
