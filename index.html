@@ -279,6 +279,41 @@ h2{font:700 32px/1.16 var(--display);text-wrap:balance}
 .cc-btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 14px;margin-top:auto;border-radius:8px;background:var(--red);color:#fff;text-decoration:none;font:700 14.5px/1.25 var(--body);text-align:center;transition:background .18s}
 .cc-btn:hover{background:#8d212c;color:#fff}
 .cc-small{font-size:13px;line-height:1.45;color:var(--muted);margin-top:-4px}
+/* Suggest-a-source choice dialog (GitHub account notice + no-account email option) */
+.smodal{width:min(540px,calc(100vw - 24px));max-height:calc(100dvh - 32px);margin:auto;padding:0;border:1px solid #d9d3c7;border-radius:16px;background:#faf8f3;color:var(--ink);box-shadow:0 24px 60px rgba(33,27,27,0.24);overflow:auto}
+.smodal::backdrop{background:rgba(33,27,27,0.5);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.smodal:not([open]){display:none}
+.sm-in{padding:24px 24px 22px;display:flex;flex-direction:column;gap:16px}
+.sm-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.sm-kicker{font:700 12px/1 var(--body);letter-spacing:0.09em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.sm-head h2{font:700 24px/1.2 var(--display);color:var(--ink);margin:0}
+.sm-close{flex:none;width:40px;height:40px;border:1px solid #dcd6ca;border-radius:999px;background:#fff;color:var(--ink);font-size:20px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:border-color .18s,color .18s,background .18s}
+.sm-close:hover,.sm-close:focus-visible{border-color:var(--red);color:var(--red);background:#fff8f8}
+.sm-lead{font-size:15px;line-height:1.58;color:var(--soft);margin:0}
+.sm-opts{display:flex;flex-direction:column;gap:12px}
+.sm-card{background:#fff;border:1px solid #e0dad0;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.sm-card.sm-rec{border-color:#d8afb4;background:#fffdfa}
+.sm-badge{display:inline-flex;align-items:center;width:fit-content;padding:3px 9px;border-radius:999px;font:700 12px/1.2 var(--body);letter-spacing:0.02em}
+.sm-badge.no-acct{background:#fdf3c2;color:#3d2f00;border:1px solid #e8d580}
+.sm-badge.gh-acct{background:#f2efe8;color:var(--soft);border:1px solid #dcd6ca}
+.sm-card h3{font:700 17px/1.3 var(--body);color:var(--ink);margin:2px 0 0}
+.sm-card p{font-size:14.5px;line-height:1.55;color:var(--soft);margin:0}
+.sm-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:4px}
+.sm-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 16px;border-radius:9px;font:700 14.5px/1.25 var(--body);text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background .18s,border-color .18s,color .18s}
+.sm-btn.primary{background:var(--red);color:#fff}
+.sm-btn.primary:hover,.sm-btn.primary:focus-visible{background:#8d212c;color:#fff;text-decoration:none}
+.sm-btn.ghost{background:#f5f3ec;border-color:#d5cfc3;color:var(--ink)}
+.sm-btn.ghost:hover,.sm-btn.ghost:focus-visible{border-color:var(--red);color:var(--red);background:#fff8f8}
+.sm-btn.ghost.is-copied{border-color:#1e6b4b;background:#f2faf6;color:#1e6b4b}
+.sm-btn.outline{background:#fff;border-color:#c9c2b6;color:var(--ink)}
+.sm-btn.outline:hover,.sm-btn.outline:focus-visible{border-color:var(--ink);background:#f5f3ec;color:var(--ink);text-decoration:none}
+.sm-note{font-size:13.5px;line-height:1.5;color:var(--muted);margin:0;padding-top:4px;border-top:1px solid #e6e1d6}
+:lang(zh-Hant) .sm-head h2{font-weight:900;font-size:23px;line-height:1.3}
+:lang(zh-Hant) .sm-lead,:lang(zh-Hant) .sm-card p{font-size:15.5px;line-height:1.68}
+:lang(zh-Hant) .sm-card h3{font-size:17.5px}
+:lang(zh-Hant) .sm-btn{font-size:15px}
+:lang(zh-Hant) .sm-note{font-size:14px}
+@media(max-width:560px){.sm-in{padding:18px 16px 18px}.sm-close{width:44px;height:44px}.sm-btn{width:100%}}
 .collab-foot{display:flex;flex-direction:column;gap:8px;padding-top:4px;font-size:16px;line-height:1.65}
 .collab-foot .cf-main{color:var(--ink)}
 .collab-foot .cf-main .cf-tag{color:var(--soft);font-size:15px;white-space:nowrap}
@@ -516,7 +551,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
       <article class="ccard ccard-cta" id="help-en">
         <div class="cc-top"><h3>Suggest a source</h3><span class="cc-plus" aria-hidden="true">+</span></div>
         <div class="cc-vis" aria-hidden="true"><svg viewBox="0 0 140 82" fill="none"><rect x="18" y="31" width="32" height="20" rx="4" stroke="#8a857e" stroke-width="1.2" fill="#fff"/><path d="M26 41h16" stroke="#b5b0a8" stroke-width="1.3" stroke-linecap="round"/><path d="M56 41c14-18 32-18 46-4" stroke="#8a857e" stroke-width="1.3" stroke-dasharray="3 4" stroke-linecap="round"/><circle cx="108" cy="41" r="7" fill="#faf7f1" stroke="#a92c38" stroke-width="1.6"/><path d="M108 38v6M105 41h6" stroke="#a92c38" stroke-width="1.4" stroke-linecap="round"/></svg></div>
-        <div class="cc-body"><p>A link and one sentence is enough to put a resource on the map for review.</p><a class="cc-btn" href="https://github.com/gainshin/awesome-ai-literacy-canada/issues/new">Suggest a source</a><p class="cc-small">Opens a GitHub form. Free account needed.</p></div>
+        <div class="cc-body"><p>A link and one sentence is enough to put a resource on the map for review.</p><a class="cc-btn" data-suggest-trigger href="https://github.com/gainshin/awesome-ai-literacy-canada/issues/new">Suggest a source</a><p class="cc-small">GitHub needs a free account — or send by email without an account.</p></div>
       </article>
     </div>
     <div class="collab-foot">
@@ -663,7 +698,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
       <article class="ccard ccard-cta" id="help-fr">
         <div class="cc-top"><h3>Proposer une source</h3><span class="cc-plus" aria-hidden="true">+</span></div>
         <div class="cc-vis" aria-hidden="true"><svg viewBox="0 0 140 82" fill="none"><rect x="18" y="31" width="32" height="20" rx="4" stroke="#8a857e" stroke-width="1.2" fill="#fff"/><path d="M26 41h16" stroke="#b5b0a8" stroke-width="1.3" stroke-linecap="round"/><path d="M56 41c14-18 32-18 46-4" stroke="#8a857e" stroke-width="1.3" stroke-dasharray="3 4" stroke-linecap="round"/><circle cx="108" cy="41" r="7" fill="#faf7f1" stroke="#a92c38" stroke-width="1.6"/><path d="M108 38v6M105 41h6" stroke="#a92c38" stroke-width="1.4" stroke-linecap="round"/></svg></div>
-        <div class="cc-body"><p>Un lien et une phrase suffisent pour ajouter une ressource à la liste de vérification.</p><a class="cc-btn" href="https://github.com/gainshin/awesome-ai-literacy-canada/issues/new">Proposer une source</a><p class="cc-small">Ouvre un formulaire GitHub. Compte gratuit requis.</p></div>
+        <div class="cc-body"><p>Un lien et une phrase suffisent pour ajouter une ressource à la liste de vérification.</p><a class="cc-btn" data-suggest-trigger href="https://github.com/gainshin/awesome-ai-literacy-canada/issues/new">Proposer une source</a><p class="cc-small">GitHub demande un compte gratuit — ou envoyez par courriel sans compte.</p></div>
       </article>
     </div>
     <div class="collab-foot">
@@ -810,7 +845,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
       <article class="ccard ccard-cta" id="help-zh">
         <div class="cc-top"><h3>推薦一筆資料</h3><span class="cc-plus" aria-hidden="true">+</span></div>
         <div class="cc-vis" aria-hidden="true"><svg viewBox="0 0 140 82" fill="none"><rect x="18" y="31" width="32" height="20" rx="4" stroke="#8a857e" stroke-width="1.2" fill="#fff"/><path d="M26 41h16" stroke="#b5b0a8" stroke-width="1.3" stroke-linecap="round"/><path d="M56 41c14-18 32-18 46-4" stroke="#8a857e" stroke-width="1.3" stroke-dasharray="3 4" stroke-linecap="round"/><circle cx="108" cy="41" r="7" fill="#faf7f1" stroke="#a92c38" stroke-width="1.6"/><path d="M108 38v6M105 41h6" stroke="#a92c38" stroke-width="1.4" stroke-linecap="round"/></svg></div>
-        <div class="cc-body"><p>一個網址加一句話就夠了，我們會接手排進待審清單。</p><a class="cc-btn" href="https://github.com/gainshin/awesome-ai-literacy-canada/issues/new">推薦一筆資料</a><p class="cc-small">會打開 GitHub 表單，需要免費帳號。</p></div>
+        <div class="cc-body"><p>一個網址加一句話就夠了，我們會接手排進待審清單。</p><a class="cc-btn" data-suggest-trigger href="https://github.com/gainshin/awesome-ai-literacy-canada/issues/new">推薦一筆資料</a><p class="cc-small">進入 GitHub 需要免費帳號 — 也可以免帳號直接寄 Email。</p></div>
       </article>
     </div>
     <div class="collab-foot">
@@ -849,6 +884,38 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     </div>
   </footer>
 </main>
+<dialog class="smodal" id="suggest-modal" aria-labelledby="sm-title" aria-describedby="sm-lead">
+  <div class="sm-in">
+    <div class="sm-head">
+      <div>
+        <p class="sm-kicker" id="sm-kicker">Suggest a source</p>
+        <h2 id="sm-title">Choose how to send your suggestion</h2>
+      </div>
+      <button type="button" class="sm-close" id="sm-close" aria-label="Close">×</button>
+    </div>
+    <p class="sm-lead" id="sm-lead">One link and a short sentence is enough. Entering GitHub requires a free GitHub account — if you don’t have one, email works directly.</p>
+    <div class="sm-opts">
+      <div class="sm-card sm-rec">
+        <span class="sm-badge no-acct" id="sm-b1">No account needed</span>
+        <h3 id="sm-h1">Send by email</h3>
+        <p id="sm-p1">Opens your email app addressed to gainshin.hsiao@mail.mcgill.ca with a short template.</p>
+        <div class="sm-actions">
+          <a class="sm-btn primary" id="sm-mail" href="mailto:gainshin.hsiao@mail.mcgill.ca">Email gainshin.hsiao@mail.mcgill.ca</a>
+          <button type="button" class="sm-btn ghost" id="sm-copy">Copy email</button>
+        </div>
+      </div>
+      <div class="sm-card">
+        <span class="sm-badge gh-acct" id="sm-b2">Requires a free GitHub account</span>
+        <h3 id="sm-h2">Submit on GitHub</h3>
+        <p id="sm-p2">Going to GitHub requires signing in with a free GitHub account. Your suggestion appears publicly in our review queue.</p>
+        <div class="sm-actions">
+          <a class="sm-btn outline" id="sm-gh" href="https://github.com/gainshin/awesome-ai-literacy-canada/issues/new" target="_blank" rel="noopener">Continue to GitHub →</a>
+        </div>
+      </div>
+    </div>
+    <p class="sm-note" id="sm-note">Privacy reminder: please don’t include personal names, photos, health records, or family details.</p>
+  </div>
+</dialog>
 <script>
 {
   const root = document.documentElement;
@@ -1017,6 +1084,7 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
     const addCard = document.createElement('a');
     addCard.className = 'icard icard-add';
     addCard.href = '#help-' + lang;
+    addCard.setAttribute('data-suggest-trigger', '');
     addCard.innerHTML = `<b aria-hidden="true">+</b><span>${t.add}</span>`;
     cardsEl.appendChild(addCard);
     allTab.textContent = t.all(cards.length);
@@ -1233,6 +1301,119 @@ html.has-motion .map-detail.is-ping{animation:detailPing .62s ease}
         timer = setTimeout(() => { numEl.textContent = rawNum; a.classList.remove('is-copied'); }, 1800);
       }
     });
+  }
+  const suggestModal = document.getElementById('suggest-modal');
+  const suggestEmail = 'gainshin.hsiao@mail.mcgill.ca';
+  const suggestI18n = {
+    en: {
+      kicker: 'Suggest a source',
+      title: 'Choose how to send your suggestion',
+      close: 'Close',
+      lead: 'One link and a short sentence is enough. Entering GitHub requires a free GitHub account — if you don’t have one, email works directly.',
+      b1: 'No account needed',
+      h1: 'Send by email',
+      p1: `Opens your email app addressed to ${suggestEmail} with a short template.`,
+      mailBtn: `Email ${suggestEmail}`,
+      copyBtn: 'Copy email',
+      copied: 'Copied',
+      subject: '[Awesome AI Literacy Canada] Source suggestion',
+      body: 'URL:\n\nWhy it helps families / older adults (one sentence):\n\n(Please do not include personal or family details.)',
+      b2: 'Requires a free GitHub account',
+      h2: 'Submit on GitHub',
+      p2: 'Going to GitHub requires signing in with a free GitHub account. Your suggestion appears publicly in our review queue.',
+      ghBtn: 'Continue to GitHub →',
+      note: 'Privacy reminder: please don’t include personal names, photos, health records, or family details.'
+    },
+    fr: {
+      kicker: 'Proposer une source',
+      title: 'Choisissez comment envoyer votre suggestion',
+      close: 'Fermer',
+      lead: 'Un lien et une courte phrase suffisent. Aller sur GitHub demande un compte GitHub gratuit — sans compte, le courriel fonctionne directement.',
+      b1: 'Sans compte',
+      h1: 'Envoyer par courriel',
+      p1: `Ouvre votre messagerie vers ${suggestEmail} avec un modèle court prêt à remplir.`,
+      mailBtn: `Écrire à ${suggestEmail}`,
+      copyBtn: 'Copier l’adresse',
+      copied: 'Copié',
+      subject: '[Awesome AI Literacy Canada] Suggestion de source',
+      body: 'Lien (URL) :\n\nPourquoi cette ressource aide les familles ou les aînés (une phrase) :\n\n(N’ajoutez aucun renseignement personnel ou familial.)',
+      b2: 'Compte GitHub gratuit requis',
+      h2: 'Soumettre sur GitHub',
+      p2: 'Aller sur GitHub demande de se connecter avec un compte GitHub gratuit. Votre suggestion apparaît publiquement dans la file de vérification.',
+      ghBtn: 'Continuer vers GitHub →',
+      note: 'Rappel de confidentialité : n’ajoutez ni noms personnels, ni photos, ni dossiers de santé, ni infos familiales.'
+    },
+    zh: {
+      kicker: '推薦一筆資料',
+      title: '選擇提交方式',
+      close: '關閉',
+      lead: '一個網址加一句簡短說明就夠了。進入 GitHub 需要登入免費的 GitHub 帳號 — 如果沒有帳號，直接寄 Email 就可以。',
+      b1: '不需要帳號',
+      h1: '免帳號直接寄 Email',
+      p1: `會開啟你的郵件軟體寄給 ${suggestEmail}，並自動帶入簡短填寫格式。`,
+      mailBtn: `寄信給 ${suggestEmail}`,
+      copyBtn: '複製信箱',
+      copied: '已複製',
+      subject: '[Awesome AI Literacy Canada] 推薦一筆 AI 素養資料',
+      body: '資料網址：\n\n一句話說明為什麼對家庭或長輩有幫助：\n\n（請勿附上任何個人或家人的隱私資料。）',
+      b2: '需要免費 GitHub 帳號',
+      h2: '前往 GitHub 表單提交',
+      p2: '進入 GitHub 前需要先登入免費的 GitHub 帳號，提交後會公開排入我們的待審清單。',
+      ghBtn: '前往 GitHub →',
+      note: '隱私提醒：請勿附上真實姓名、照片、病歷或任何家人個人資料。'
+    }
+  };
+  let copyEmailTimer = null;
+  const openSuggestModal = () => {
+    if (!suggestModal) return;
+    const activeLang = document.querySelector('main:not([hidden])')?.id?.replace('page-', '') || 'en';
+    const s = suggestI18n[activeLang] || suggestI18n.en;
+    suggestModal.lang = document.documentElement.lang;
+    document.getElementById('sm-kicker').textContent = s.kicker;
+    document.getElementById('sm-title').textContent = s.title;
+    document.getElementById('sm-close').setAttribute('aria-label', s.close);
+    document.getElementById('sm-lead').textContent = s.lead;
+    document.getElementById('sm-b1').textContent = s.b1;
+    document.getElementById('sm-h1').textContent = s.h1;
+    document.getElementById('sm-p1').textContent = s.p1;
+    const mailEl = document.getElementById('sm-mail');
+    mailEl.textContent = s.mailBtn;
+    mailEl.href = `mailto:${suggestEmail}?subject=${encodeURIComponent(s.subject)}&body=${encodeURIComponent(s.body)}`;
+    const copyBtn = document.getElementById('sm-copy');
+    clearTimeout(copyEmailTimer);
+    copyBtn.classList.remove('is-copied');
+    copyBtn.textContent = s.copyBtn;
+    document.getElementById('sm-b2').textContent = s.b2;
+    document.getElementById('sm-h2').textContent = s.h2;
+    document.getElementById('sm-p2').textContent = s.p2;
+    document.getElementById('sm-gh').textContent = s.ghBtn;
+    document.getElementById('sm-note').textContent = s.note;
+    if (suggestModal.showModal) suggestModal.showModal();
+    else suggestModal.setAttribute('open', '');
+  };
+  const closeSuggestModal = () => {
+    if (!suggestModal) return;
+    if (suggestModal.close) suggestModal.close();
+    else suggestModal.removeAttribute('open');
+  };
+  if (suggestModal) {
+    document.getElementById('sm-close')?.addEventListener('click', closeSuggestModal);
+    suggestModal.addEventListener('click', e => { if (e.target === suggestModal) closeSuggestModal(); });
+    document.getElementById('sm-copy')?.addEventListener('click', e => {
+      const btn = e.currentTarget;
+      const activeLang = document.querySelector('main:not([hidden])')?.id?.replace('page-', '') || 'en';
+      const s = suggestI18n[activeLang] || suggestI18n.en;
+      if (navigator.clipboard?.writeText) navigator.clipboard.writeText(suggestEmail).catch(() => fallbackCopy(suggestEmail));
+      else fallbackCopy(suggestEmail);
+      clearTimeout(copyEmailTimer);
+      btn.classList.add('is-copied');
+      btn.textContent = `✓ ${s.copied}`;
+      if (a11yLive) a11yLive.textContent = `${s.copied}: ${suggestEmail}`;
+      copyEmailTimer = setTimeout(() => { btn.textContent = s.copyBtn; btn.classList.remove('is-copied'); }, 1800);
+    });
+    for (const trig of document.querySelectorAll('[data-suggest-trigger], #nav-cta, .desk-help-link')) {
+      trig.addEventListener('click', e => { e.preventDefault(); openSuggestModal(); });
+    }
   }
 }
 </script>
