@@ -19,7 +19,7 @@
 *{box-sizing:border-box;min-width:0;margin:0;padding:0}
 [hidden]{display:none!important}
 body{background:var(--page);color:var(--ink);font:500 17px/1.45 var(--body)}
-.lang{position:sticky;top:0;z-index:1;background:#fff;border-bottom:1px solid var(--line)}
+.lang{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 8px rgba(33,27,27,0.05)}
 /* Two steps: choose a language, then print. Print is the only filled red button, so it reads as the goal. */
 .lang-in{max-width:960px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px 20px}
 .step{display:flex;align-items:center;gap:10px}
@@ -50,11 +50,9 @@ body{background:var(--page);color:var(--ink);font:500 17px/1.45 var(--body)}
 
 /* Left column: 6 stacked horizontal bars */
 .bars{display:flex;flex-direction:column;gap:13px}
-.bar{position:relative;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 16px 14px 18px;display:flex;align-items:center;gap:14px;flex:1 0 auto}
+.bar{position:relative;isolation:isolate;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 16px 14px 18px;display:flex;align-items:center;gap:14px;flex:1 0 auto}
 .bar.hi{background:var(--blue);border-color:#b6daec;color:var(--blueink)}
-.bar-copy{position:relative;z-index:1;flex:1}
-/* One left edge: the number hangs in its own column; title, action and details all start at the same line. */
-.bar-copy{padding-left:30px}
+.bar-copy{position:relative;flex:1;padding-left:30px}
 .bar h2{position:relative;font:700 25px/1.12 var(--display);margin-bottom:5px;color:var(--ink);text-wrap:balance}
 .bar h2 b{position:absolute;left:-30px;top:0}
 .bar.hi h2{color:var(--blueink)}
