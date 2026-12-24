@@ -39,11 +39,11 @@ Practical family takeaway: teach relatives to distinguish replies that **endorse
 
 ## Canonical Files & Directory
 
-- [Interactive Trilingual Web Map](index.html): Offline-first web guide with English (`#en`), French (`#fr`), and Traditional Chinese (`#zh`), 7-station illustrated map, and interactive 19-card review desk.
+- [Interactive Trilingual Web Map](https://gainshin.github.io/awesome-ai-literacy-canada/): Offline-first web guide with English (`#en`), French (`#fr`), and Traditional Chinese (`#zh`), 7-station illustrated map, and interactive 19-card review desk.
 - [README (English)](README.md): Main English guide, situation table, reference queue, and health sycophancy curator's note.
 - [README (Français)](README.fr.md): Canadian French mirror of the guide and curator's note.
 - [README (繁體中文)](README.zh-Hant.md): Traditional Chinese mirror of the guide and curator's note.
-- [One-Page Fridge Handout (Draft)](handouts/ai-literacy-handout-01-canada.html): Printable trilingual public-health-style one-pager ("6 Situations, One Habit: Stop First"), currently in review.
+- [One-Page Fridge Handout (Draft)](https://gainshin.github.io/awesome-ai-literacy-canada/handouts/ai-literacy-handout-01-canada.html): Printable trilingual public-health-style one-pager ("6 Situations, One Habit: Stop First"), currently in review.
 - [Contributing Guidelines (EN)](CONTRIBUTING.md) / [(FR)](CONTRIBUTING.fr.md) / [(ZH)](CONTRIBUTING.zh-Hant.md): Full inclusion rubric and 5-field provenance schema.
 - [Role Lists — Helping Parents](lists/parents.md) / [(FR)](lists/parents.fr.md) / [(ZH)](lists/parents.zh-Hant.md)
 - [Role Lists — Helping a Child](lists/kids.md) / [(FR)](lists/kids.fr.md) / [(ZH)](lists/kids.zh-Hant.md)

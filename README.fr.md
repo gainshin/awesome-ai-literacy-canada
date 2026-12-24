@@ -5,7 +5,7 @@
 
 Un badge vert veut dire que chaque page déjà listée a un éditeur et une date de vérification par une personne. Il ne veut pas dire que la carte est complète.
 
-[繁體中文](README.zh-Hant.md) · [English](README.md) · **Français** · [Carte web interactive](index.html)
+[繁體中文](README.zh-Hant.md) · [English](README.md) · **Français** · [Carte web interactive](https://gainshin.github.io/awesome-ai-literacy-canada/#fr)
 
 L'information sur la littératie en IA est dispersée entre la recherche, les nouvelles, les pages gouvernementales, les infolettres et les feuilles à imprimer. Cette carte la range selon la question que votre famille vous pose maintenant : [comprendre ce que l'IA dit](#ref-comprendre), [reconnaître un contenu fait par une IA](#ref-reconnaitre), [les arnaques et les hypertrucages](#ref-arnaques), [choisir un outil pour un enfant](#ref-outils), [régler le téléphone ou le compte d'un parent](#ref-reglage), [protéger la vie privée de la famille](#ref-privee), et [apprendre à la famille à juger par elle-même](#ref-juger). Chaque arrêt a une phrase sur la question familiale à laquelle il répond.
 
@@ -164,7 +164,7 @@ Quand des personnes âgées font un choix de santé, elles regardent et retienne
 
 Une seule page. Imprimez-la et remettez-la à une personne âgée ou à un enfant. Un PDF n'est listé qu'après vérification par une personne, et la liste indique cette date.
 
-Voir la [liste des feuilles](handouts/README.fr.md). Aucun fichier n'a encore passé la vérification. Une ébauche HTML imprimable est en révision : [Feuille d'une page pour le frigo (ébauche)](handouts/ai-literacy-handout-01-canada.html).
+Voir la [liste des feuilles](handouts/README.fr.md). Aucun fichier n'a encore passé la vérification. Une ébauche HTML imprimable est en révision : [Feuille d'une page pour le frigo (ébauche)](https://gainshin.github.io/awesome-ai-literacy-canada/handouts/ai-literacy-handout-01-canada.html#fr).
 
 ---
 

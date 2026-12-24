@@ -5,7 +5,7 @@
 
 綠燈只代表目前列出的每一筆都有出處和人工審核日期，不代表這份地圖已經完成。
 
-**繁體中文** · [English](README.md) · [Français](README.fr.md) · [互動式網頁版地圖](index.html)
+**繁體中文** · [English](README.md) · [Français](README.fr.md) · [互動式網頁版地圖](https://gainshin.github.io/awesome-ai-literacy-canada/#zh)
 
 把散落在研究、新聞、政府資源、電子報與講義裡的 AI 素養資訊，照「家人現在問你哪一件事」排成幾站：[看懂 AI 在說什麼](#看懂-ai-在說什麼)、[辨認 AI 做的內容](#辨認-ai-做的內容)、[防詐騙與深偽](#防詐騙與深偽)、[替孩子挑工具](#替孩子挑工具)、[替爸媽設定](#替爸媽設定)、[守住家庭隱私](#守住家庭隱私)，以及[教家人自己判斷](#教家人自己判斷)。每一項都附一句話重點，讓你先知道它能幫你回答家人的哪個問題。
 
@@ -164,7 +164,7 @@
 
 每份只有一頁，印出來可以直接給長輩或孩子看。PDF 要經過人工審核才會列出來，並標註審核日期。
 
-查看[講義清單](handouts/README.zh-Hant.md)（目前尚無已審核的檔案）。目前有一份可列印的 HTML 草稿正在審查中：[一頁冰箱講義（草稿）](handouts/ai-literacy-handout-01-canada.html)。
+查看[講義清單](handouts/README.zh-Hant.md)（目前尚無已審核的檔案）。目前有一份可列印的 HTML 草稿正在審查中：[一頁冰箱講義（草稿）](https://gainshin.github.io/awesome-ai-literacy-canada/handouts/ai-literacy-handout-01-canada.html#zh)。
 
 ---
 

@@ -5,7 +5,7 @@
 
 A green badge means every page listed so far has a publisher and a date when a person reviewed it. It does not mean the map is finished.
 
-[繁體中文](README.zh-Hant.md) · **English** · [Français](README.fr.md) · [Interactive web map](index.html)
+[繁體中文](README.zh-Hant.md) · **English** · [Français](README.fr.md) · [Interactive web map](https://gainshin.github.io/awesome-ai-literacy-canada/#en)
 
 AI literacy material is scattered across research, news, government pages, newsletters, and handouts. This map lines it up by the question your family is asking you right now: [what the AI is actually saying](#ref-wording), [how to tell when AI made something](#ref-spotting), [scams and deepfakes](#ref-scams), [choosing a tool for a child](#ref-tools), [setting a parent's phone or account up](#ref-setup), [keeping the family's privacy](#ref-privacy), and [teaching the family to judge for themselves](#ref-judge). Each stop has one sentence on which family question it answers.
 
@@ -164,7 +164,7 @@ When older adults make a health choice, they already tend to look at, and rememb
 
 One page. Print it and hand it to an older relative or a child. A PDF is listed only after a person has reviewed it, and the list shows that date.
 
-See the [handout list](handouts/README.md). Nothing has passed review yet. A printable HTML draft is currently in review: [One-page fridge handout (draft)](handouts/ai-literacy-handout-01-canada.html).
+See the [handout list](handouts/README.md). Nothing has passed review yet. A printable HTML draft is currently in review: [One-page fridge handout (draft)](https://gainshin.github.io/awesome-ai-literacy-canada/handouts/ai-literacy-handout-01-canada.html#en).
 
 ---
 
